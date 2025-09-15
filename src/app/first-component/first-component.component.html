@@ -1,0 +1,15 @@
+<div class="calculadora">
+
+    <p>Dime un numero: </p> <input [(ngModel)]="numero" placeholder="Escribe un numero">
+    <p>Dime otro numero: </p> <input [(ngModel)]="numero2" placeholder="Escribe un numero">
+
+    <button (click)="sumar()">Sumar</button>
+    <button (click)="restar()">Restar</button>
+    <button (click)="multiplicar()">Multiplicar</button>
+    <button (click)="dividir()">Dividir</button>
+    <button (click)="potencia()">Potencia</button>
+    <button (click)="raizCuadrada()">Raiz Cuadrada</button>
+
+    <p>Resultado: {{ resultado }}</p>
+
+</div>
